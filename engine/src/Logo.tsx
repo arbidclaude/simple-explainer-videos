@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import StickRT from "./stick/runtime.js";
 import { Stick } from "./Stick";
-import { FONT, INK, RED, YELLOW } from "./kit";
+import { FONT, GPU, HzBadge, INK, Monitor, PriceTag, RED, Stopwatch, YELLOW } from "./kit";
 import lib0 from "./stick/library.json";
 
 // Doodle Specs: the stick figure from the videos, wearing doodle "specs" (glasses).
@@ -84,17 +84,56 @@ const Wordmark: React.FC<{ x: number; y: number; size: number }> = ({ x, y, size
 );
 
 /** Wide logo: full stick figure with specs pointing at the name. */
-const Lockup: React.FC = () => {
-  const fig = { ground_y: 560, actors: [{ x: 250, pose: "point", expression: "happy", scale: 1.75, face: "right" }] };
+const LOCKUP_FIG = { ground_y: 560, actors: [{ x: 250, pose: "point", expression: "happy", scale: 1.75, face: "right" }] };
+const LockupArt: React.FC = () => (
+  <g>
+    <Stick look="thumb" t={20} dur={20} T={0} scene={LOCKUP_FIG} />
+    <HeadSpecs scene={LOCKUP_FIG} />
+    <Wordmark x={470} y={330} size={170} />
+  </g>
+);
+const Lockup: React.FC = () => (
+  <svg viewBox="0 0 1600 600" width="100%" height="100%">
+    <rect width={1600} height={600} fill="#fff" />
+    <LockupArt />
+  </svg>
+);
+
+/**
+ * YouTube banner, 2560x1440. YouTube shows only the middle 1546x423 on phones
+ * ("All devices"), so the whole logo sits inside that box with margin.
+ * Desktop shows a 2560x423 strip and TV the full image: faint doodles fill those edges.
+ */
+const SAFE = { x: 507, y: 508, w: 1546, h: 423 };
+const Banner: React.FC = () => {
+  // the lockup's drawn area (figure head top to feet, figure left to "s" right)
+  const art = { x: 190, y: 70, w: 1300, h: 505 };
+  const k = Math.min((SAFE.w - 120) / art.w, (SAFE.h - 50) / art.h);
+  const ox = SAFE.x + (SAFE.w - art.w * k) / 2 - art.x * k;
+  const oy = SAFE.y + (SAFE.h - art.h * k) / 2 - art.y * k;
+  const faint = { opacity: 0.22 };
   return (
-    <svg viewBox="0 0 1600 600" width="100%" height="100%">
-      <rect width={1600} height={600} fill="#fff" />
-      <Stick look="thumb" t={20} dur={20} T={0} scene={fig} />
-      <HeadSpecs scene={fig} />
-      <Wordmark x={470} y={330} size={170} />
+    <svg viewBox="0 0 2560 1440" width="100%" height="100%">
+      <rect width={2560} height={1440} fill="#fff" />
+      {/* desktop/TV-only doodles, left and right of the safe box */}
+      <g {...faint}>
+        <g transform="translate(250 720) rotate(-8)"><Monitor w={260} h={160} /></g>
+        <g transform="translate(2310 700) rotate(7)"><GPU w={260} /></g>
+        <g transform="translate(150 1140) rotate(10)"><Stopwatch r={70} t={0} /></g>
+        <g transform="translate(2380 1120) rotate(-6)"><PriceTag text="$$$" w={170} /></g>
+        <g transform="translate(330 300) rotate(-12)"><HzBadge hz="144" w={180} /></g>
+        <g transform="translate(2240 300) rotate(9)"><HzBadge hz="240" w={180} /></g>
+      </g>
+      <g transform={`translate(${ox} ${oy}) scale(${k})`}><LockupArt /></g>
     </svg>
   );
 };
+const BannerGuide: React.FC = () => (
+  <svg viewBox="0 0 2560 1440" width="100%" height="100%" style={{ position: "absolute" }}>
+    <rect x={SAFE.x} y={SAFE.y} width={SAFE.w} height={SAFE.h} fill="none" stroke="#00b3ff" strokeWidth={6} strokeDasharray="20 14" />
+    <rect x={0} y={SAFE.y} width={2560} height={SAFE.h} fill="none" stroke="#ff8a00" strokeWidth={6} strokeDasharray="20 14" />
+  </svg>
+);
 
 /** Draws specs on the rig's head, read from the SVG the rig produced. */
 const HeadSpecs: React.FC<{ scene: any }> = ({ scene }) => {
@@ -121,6 +160,9 @@ const StickSvg = (scene: any): string => {
   return (StickRT as any).frame({ scenes: [{ duration: 20, ground: false, ground_y: 640, ...scene }] }, lib, "thumb", 0, 20, { T: 0 });
 };
 
-export const Logo: React.FC<{ variant: "avatar" | "lockup" }> = ({ variant }) => (
-  <AbsoluteFill style={{ backgroundColor: "#fff" }}>{variant === "avatar" ? <Avatar /> : <Lockup />}</AbsoluteFill>
+export const Logo: React.FC<{ variant: "avatar" | "lockup" | "banner" | "bannerGuide" }> = ({ variant }) => (
+  <AbsoluteFill style={{ backgroundColor: "#fff" }}>
+    {variant === "avatar" ? <Avatar /> : variant === "lockup" ? <Lockup /> : <Banner />}
+    {variant === "bannerGuide" && <BannerGuide />}
+  </AbsoluteFill>
 );
