@@ -23,15 +23,18 @@ const lib: any = {
     },
   },
 };
+// Heavier lines for thumbnails, which are seen small.
+lib.styles.thumb = { ...lib.styles.yt, stroke: 9, wobble: 1.2, boil: false };
 
 export type StickScene = {
   actors?: any[];
   props?: any[];
+  ground_y?: number;
 };
 
 /** Draws one Sticklore scene at time t (seconds into the beat). */
-export const Stick: React.FC<{ scene: StickScene; t: number; dur: number; T: number }> = ({ scene, t, dur, T }) => {
+export const Stick: React.FC<{ scene: StickScene; t: number; dur: number; T: number; look?: string }> = ({ scene, t, dur, T, look = "yt" }) => {
   const sc = { duration: dur, ground: false, ground_y: 640, ...scene };
-  const svg = StickRT.frame({ scenes: [sc] }, lib, "yt", 0, Math.min(t, dur), { T });
+  const svg = StickRT.frame({ scenes: [sc] }, lib, look, 0, Math.min(t, dur), { T });
   return <g dangerouslySetInnerHTML={{ __html: svg }} />;
 };
