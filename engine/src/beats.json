@@ -1,0 +1,522 @@
+[
+ {
+  "chapter": "REFRESH RATE",
+  "text": "Your monitor isn't actually showing you a moving picture.",
+  "visual": "Stick figure staring at a monitor, a ball moving across it",
+  "id": 0,
+  "file": "vo/000.wav",
+  "dur": 3.11
+ },
+ {
+  "chapter": "REFRESH RATE",
+  "text": "It's showing you a bunch of still pictures, one after another, really fast. Like a flipbook.",
+  "visual": "Monitor splits into a row of still frames, then a flipbook flipping",
+  "id": 1,
+  "file": "vo/001.wav",
+  "dur": 5.102
+ },
+ {
+  "chapter": "REFRESH RATE",
+  "text": "How many of those pictures it can show every second is called the refresh rate, and it's measured in hertz.",
+  "visual": "Big \"Hz\" label, \"pictures per second\" underneath",
+  "id": 2,
+  "file": "vo/002.wav",
+  "dur": 6.008
+ },
+ {
+  "chapter": "REFRESH RATE",
+  "text": "So a 60 hertz monitor shows 60 pictures every second. A 240 hertz monitor shows 240.",
+  "visual": "60 tiny frames vs 240 tiny frames, crammed together",
+  "id": 3,
+  "file": "vo/003.wav",
+  "dur": 7.547
+ },
+ {
+  "chapter": "REFRESH RATE",
+  "text": "But here's the thing most people miss. The monitor only *shows* the pictures. Your graphics card has to *make* them. That's your FPS, frames per second.",
+  "visual": "GPU drawing frames and handing them to the monitor like a conveyor belt",
+  "id": 4,
+  "file": "vo/004.wav",
+  "dur": 9.314
+ },
+ {
+  "chapter": "REFRESH RATE",
+  "text": "If your PC only makes 60 frames, a 240 hertz monitor can't magically show you 240.",
+  "visual": "GPU sweating, monitor waiting with empty slots: \"???\"",
+  "id": 5,
+  "file": "vo/005.wav",
+  "dur": 7.345
+ },
+ {
+  "chapter": "REFRESH RATE",
+  "text": "And one more thing: a lot of people buy a fast monitor, plug it in, and it's still running at 60 hertz, because they never changed it in the settings.",
+  "visual": "Stick figure happy with new monitor; zoom on Windows display settings \"60 Hz\" circled in red",
+  "id": 6,
+  "file": "vo/006.wav",
+  "dur": 9.04
+ },
+ {
+  "chapter": "REFRESH RATE",
+  "text": "So, let's go through every refresh rate, from the one you probably have right now to the ones that sound fake.",
+  "visual": "",
+  "id": 7,
+  "file": "vo/007.wav",
+  "dur": 6.32
+ },
+ {
+  "chapter": "60 HZ",
+  "text": "60 hertz is the default. It's what most office monitors, cheap laptops, and a lot of TVs run at.",
+  "visual": "60 Hz badge, \"The default\" label; office stick figure with spreadsheet",
+  "id": 8,
+  "file": "vo/008.wav",
+  "dur": 6.434
+ },
+ {
+  "chapter": "60 HZ",
+  "text": "Every picture stays on screen for about 16.7 milliseconds before the next one shows up.",
+  "visual": "\"1 frame = 16.7 ms\" with a stopwatch",
+  "id": 9,
+  "file": "vo/009.wav",
+  "dur": 6.001
+ },
+ {
+  "chapter": "60 HZ",
+  "text": "For browsing, watching YouTube, writing emails, it's totally fine. Movies are only 24 frames per second anyway.",
+  "visual": "Chrome, YouTube, email icons with green ticks; film reel \"24 fps\"",
+  "id": 10,
+  "file": "vo/010.wav",
+  "dur": 8.049
+ },
+ {
+  "chapter": "60 HZ",
+  "text": "But move your mouse fast, or play a fast game, and you'll notice things look a bit choppy and blurry.",
+  "visual": "Mouse cursor leaving a trail of separate copies; fast car looking stuttery",
+  "id": 11,
+  "file": "vo/011.wav",
+  "dur": 5.849
+ },
+ {
+  "chapter": "60 HZ",
+  "text": "Now, should you buy a 60 hertz monitor?",
+  "visual": "Question card: \"Should you buy 60Hz?\"",
+  "id": 12,
+  "file": "vo/012.wav",
+  "dur": 2.213
+ },
+ {
+  "chapter": "60 HZ",
+  "text": "Only if it's for work, school, or watching videos. If you game at all, even casually, skip it. Faster monitors are cheap now.",
+  "visual": "Office \u2713, Gaming \u2717 (hand-drawn X)",
+  "id": 13,
+  "file": "vo/013.wav",
+  "dur": 7.942
+ },
+ {
+  "chapter": "75 HZ",
+  "text": "75 hertz is that weird little upgrade you see on a lot of budget monitors.",
+  "visual": "75 Hz badge, \"Budget bump\" label",
+  "id": 14,
+  "file": "vo/014.wav",
+  "dur": 5.033
+ },
+ {
+  "chapter": "75 HZ",
+  "text": "It's 25 percent more pictures than 60, so every frame is on screen for about 13.3 milliseconds.",
+  "visual": "\"16.7 ms \u2192 13.3 ms\" with a small arrow",
+  "id": 15,
+  "file": "vo/015.wav",
+  "dur": 7.36
+ },
+ {
+  "chapter": "75 HZ",
+  "text": "You'll notice it a little when scrolling, but honestly, most people can't tell the difference in a blind test.",
+  "visual": "Two identical monitors, stick figure shrugging \"same?\"",
+  "id": 16,
+  "file": "vo/016.wav",
+  "dur": 6.073
+ },
+ {
+  "chapter": "75 HZ",
+  "text": "Now, should you buy a 75 hertz monitor?",
+  "visual": "Question card",
+  "id": 17,
+  "file": "vo/017.wav",
+  "dur": 2.585
+ },
+ {
+  "chapter": "75 HZ",
+  "text": "Only if it costs the same as the 60 hertz one. It's a free bonus, not a reason to pick a monitor.",
+  "visual": "Two price tags, equal sign, \"free bonus\" label",
+  "id": 18,
+  "file": "vo/018.wav",
+  "dur": 6.366
+ },
+ {
+  "chapter": "120 HZ",
+  "text": "120 hertz is where things start to feel different.",
+  "visual": "120 Hz badge, \"Smooth\" label",
+  "id": 19,
+  "file": "vo/019.wav",
+  "dur": 3.528
+ },
+ {
+  "chapter": "120 HZ",
+  "text": "It's double 60, so each frame only lasts about 8.3 milliseconds. Scrolling feels like butter.",
+  "visual": "\"16.7 ms \u2192 8.3 ms\"; phone scrolling with a butter stick next to it",
+  "id": 20,
+  "file": "vo/020.wav",
+  "dur": 6.869
+ },
+ {
+  "chapter": "120 HZ",
+  "text": "That's why most flagship phones use it now, and why the PS5 and Xbox Series X can output 120 frames in some games.",
+  "visual": "Phone with \"120Hz\" label; game console + controller \"up to 120 fps\"",
+  "id": 21,
+  "file": "vo/021.wav",
+  "dur": 8.98
+ },
+ {
+  "chapter": "120 HZ",
+  "text": "You'll also see 100 hertz on a lot of new budget monitors, which is basically the cheaper cousin.",
+  "visual": "100 Hz badge smaller, labelled \"cheaper cousin\"",
+  "id": 22,
+  "file": "vo/022.wav",
+  "dur": 6.075
+ },
+ {
+  "chapter": "120 HZ",
+  "text": "Once you've used 120 for a week, going back to 60 feels like your screen is lagging.",
+  "visual": "Stick figure going back to 60 Hz monitor, disgusted face",
+  "id": 23,
+  "file": "vo/023.wav",
+  "dur": 5.947
+ },
+ {
+  "chapter": "120 HZ",
+  "text": "Now, should you buy a 120 hertz monitor?",
+  "visual": "Question card",
+  "id": 24,
+  "file": "vo/024.wav",
+  "dur": 2.679
+ },
+ {
+  "chapter": "120 HZ",
+  "text": "Yes, if you play on a console or want a smooth everyday screen. It's the biggest jump you'll ever feel.",
+  "visual": "Console \u2713, Everyday \u2713, big \"BIGGEST JUMP\" circled",
+  "id": 25,
+  "file": "vo/025.wav",
+  "dur": 6.365
+ },
+ {
+  "chapter": "144 HZ",
+  "text": "144 hertz is the classic gaming monitor. For about ten years, \"gaming monitor\" basically meant 144 hertz.",
+  "visual": "144 Hz badge, \"Gaming standard\" label; gamer stick figure with headset",
+  "id": 26,
+  "file": "vo/026.wav",
+  "dur": 8.984
+ },
+ {
+  "chapter": "144 HZ",
+  "text": "Why 144 and not 150? One popular theory is that it's exactly 6 times 24, the frame rate of movies, so films play back evenly.",
+  "visual": "\"144 = 6 \u00d7 24\" in coloured blocks; film reel",
+  "id": 27,
+  "file": "vo/027.wav",
+  "dur": 11.07
+ },
+ {
+  "chapter": "144 HZ",
+  "text": "Each frame lasts about 6.9 milliseconds. In shooters, enemies move smoothly instead of teleporting across the screen.",
+  "visual": "Enemy stick figure jumping in chunks at 60 Hz vs gliding at 144 Hz",
+  "id": 28,
+  "file": "vo/028.wav",
+  "dur": 8.237
+ },
+ {
+  "chapter": "144 HZ",
+  "text": "And this is where you need a real graphics card. To actually see 144, your PC needs to make around 144 frames per second.",
+  "visual": "GPU + \"144 FPS\" in red; weak GPU crossed out",
+  "id": 29,
+  "file": "vo/029.wav",
+  "dur": 9.596
+ },
+ {
+  "chapter": "144 HZ",
+  "text": "Now, should you buy a 144 hertz monitor?",
+  "visual": "Question card",
+  "id": 30,
+  "file": "vo/030.wav",
+  "dur": 3.035
+ },
+ {
+  "chapter": "144 HZ",
+  "text": "For most PC gamers, yes. It's cheap, every graphics card from the last few years can feed it, and it's a huge upgrade over 60.",
+  "visual": "Price tag \"cheap\", GPU \u2713, \"Best value\" circled",
+  "id": 31,
+  "file": "vo/031.wav",
+  "dur": 8.701
+ },
+ {
+  "chapter": "165 & 180 HZ",
+  "text": "165 and 180 hertz are what 144 turned into.",
+  "visual": "165 Hz and 180 Hz badges side by side",
+  "id": 32,
+  "file": "vo/032.wav",
+  "dur": 5.786
+ },
+ {
+  "chapter": "165 & 180 HZ",
+  "text": "Manufacturers basically took 144 hertz panels, pushed them a bit faster, and kept the price almost the same.",
+  "visual": "Monitor on a treadmill going faster; price tag unchanged",
+  "id": 33,
+  "file": "vo/033.wav",
+  "dur": 8.026
+ },
+ {
+  "chapter": "165 & 180 HZ",
+  "text": "A frame lasts around 6 milliseconds, and you'll see 165 a lot on 1440p monitors, which is a really popular sweet spot for gaming.",
+  "visual": "\"\u2248 6 ms\"; \"1440p + 165Hz = sweet spot\" label",
+  "id": 34,
+  "file": "vo/034.wav",
+  "dur": 10.5
+ },
+ {
+  "chapter": "165 & 180 HZ",
+  "text": "Can you feel the difference from 144? Barely. But you're not paying for it either.",
+  "visual": "Two monitors, stick figure squinting",
+  "id": 35,
+  "file": "vo/035.wav",
+  "dur": 5.528
+ },
+ {
+  "chapter": "165 & 180 HZ",
+  "text": "Now, should you buy a 165 or 180 hertz monitor?",
+  "visual": "Question card",
+  "id": 36,
+  "file": "vo/036.wav",
+  "dur": 4.555
+ },
+ {
+  "chapter": "165 & 180 HZ",
+  "text": "Yes, if it's the same price as a 144. Today these have mostly replaced 144 on store shelves anyway.",
+  "visual": "Store shelf: 144 Hz box pushed aside by 165/180 boxes",
+  "id": 37,
+  "file": "vo/037.wav",
+  "dur": 8.679
+ },
+ {
+  "chapter": "240 HZ",
+  "text": "240 hertz is where we get into esports territory.",
+  "visual": "240 Hz badge, \"Esports\" label; trophy",
+  "id": 38,
+  "file": "vo/038.wav",
+  "dur": 3.775
+ },
+ {
+  "chapter": "240 HZ",
+  "text": "Each frame only lasts about 4.2 milliseconds. In fast games like Valorant, Counter-Strike, or Fortnite, everything just feels instant.",
+  "visual": "\"4.2 ms\"; three generic game screenshots replaced by stick-figure shooter scene",
+  "id": 39,
+  "file": "vo/039.wav",
+  "dur": 9.64
+ },
+ {
+  "chapter": "240 HZ",
+  "text": "There are even OLED monitors at 240 hertz now, which combine crazy smoothness with really good picture quality.",
+  "visual": "OLED monitor with perfect blacks, sparkle",
+  "id": 40,
+  "file": "vo/040.wav",
+  "dur": 7.589
+ },
+ {
+  "chapter": "240 HZ",
+  "text": "But here's the catch: to use it, your PC has to push 240 frames per second, which is easy in esports games and really hard in big, demanding ones.",
+  "visual": "Esports game \"240 fps \u2713\"; huge open-world game \"70 fps \u2717\" with GPU on fire",
+  "id": 41,
+  "file": "vo/041.wav",
+  "dur": 10.776
+ },
+ {
+  "chapter": "240 HZ",
+  "text": "Now, should you buy a 240 hertz monitor?",
+  "visual": "Question card",
+  "id": 42,
+  "file": "vo/042.wav",
+  "dur": 2.829
+ },
+ {
+  "chapter": "240 HZ",
+  "text": "If you play competitive shooters and your PC can keep up, yes. If you mostly play big story games, you won't use most of it.",
+  "visual": "Shooter \u2713; Story game \u2717",
+  "id": 43,
+  "file": "vo/043.wav",
+  "dur": 7.923
+ },
+ {
+  "chapter": "360 HZ",
+  "text": "360 hertz monitors first showed up in 2020, and they were made basically for pro players.",
+  "visual": "360 Hz badge, \"Pro level\" label; \"2020\" written in marker",
+  "id": 44,
+  "file": "vo/044.wav",
+  "dur": 6.898
+ },
+ {
+  "chapter": "360 HZ",
+  "text": "Each frame lasts about 2.8 milliseconds.",
+  "visual": "\"2.8 ms\"",
+  "id": 45,
+  "file": "vo/045.wav",
+  "dur": 2.934
+ },
+ {
+  "chapter": "360 HZ",
+  "text": "Here's something interesting. Going from 60 to 120 saves you about 8 milliseconds per frame. Going from 240 to 360 only saves about 1.4.",
+  "visual": "Bar chart: 60\u2192120 big drop; 240\u2192360 tiny drop, circled",
+  "id": 46,
+  "file": "vo/046.wav",
+  "dur": 12.898
+ },
+ {
+  "chapter": "360 HZ",
+  "text": "The higher you go, the smaller the upgrade gets. That's called diminishing returns.",
+  "visual": "\"Diminishing returns\" label; staircase with shrinking steps",
+  "id": 47,
+  "file": "vo/047.wav",
+  "dur": 5.22
+ },
+ {
+  "chapter": "360 HZ",
+  "text": "Now, should you buy a 360 hertz monitor?",
+  "visual": "Question card",
+  "id": 48,
+  "file": "vo/048.wav",
+  "dur": 2.878
+ },
+ {
+  "chapter": "360 HZ",
+  "text": "Only if you're really serious about competitive games. For everyone else, you'll be paying a lot more for a difference you'll struggle to notice.",
+  "visual": "Pro gamer \u2713; normal person with wallet \u2717",
+  "id": 49,
+  "file": "vo/049.wav",
+  "dur": 8.142
+ },
+ {
+  "chapter": "500 \u2013 600 HZ",
+  "text": "Then it got silly. 500 hertz, 540 hertz, and now even 600 hertz monitors are real, and you can buy them.",
+  "visual": "500, 540, 600 badges stacking; stick figure jaw on the floor",
+  "id": 50,
+  "file": "vo/050.wav",
+  "dur": 8.499
+ },
+ {
+  "chapter": "500 \u2013 600 HZ",
+  "text": "A frame here lasts less than 2 milliseconds.",
+  "visual": "\"< 2 ms\"",
+  "id": 51,
+  "file": "vo/051.wav",
+  "dur": 2.816
+ },
+ {
+  "chapter": "500 \u2013 600 HZ",
+  "text": "To fill one, you'd need around 500 frames per second, which only light esports games at low settings can really hit.",
+  "visual": "Game settings screen, everything on \"LOW\", FPS counter \"540\"",
+  "id": 52,
+  "file": "vo/052.wav",
+  "dur": 7.622
+ },
+ {
+  "chapter": "500 \u2013 600 HZ",
+  "text": "Brands like ASUS and BenQ make these for tournament-level players, where one tiny advantage might win a round.",
+  "visual": "Tournament stage, stick figure pro, \"1 round = $$$\"",
+  "id": 53,
+  "file": "vo/053.wav",
+  "dur": 7.232
+ },
+ {
+  "chapter": "500 \u2013 600 HZ",
+  "text": "Now, should you buy a 500 or 600 hertz monitor?",
+  "visual": "Question card",
+  "id": 54,
+  "file": "vo/054.wav",
+  "dur": 3.688
+ },
+ {
+  "chapter": "500 \u2013 600 HZ",
+  "text": "Honestly? Only if you're competing at a high level. For literally everyone else, it's overkill.",
+  "visual": "\"OVERKILL\" stamped in red",
+  "id": 55,
+  "file": "vo/055.wav",
+  "dur": 5.639
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "And yes, 1000 hertz monitors exist now too. LG makes one.",
+  "visual": "1000 Hz badge, huge; \"LG UltraGear\" label; stick figure \"what.\"",
+  "id": 56,
+  "file": "vo/056.wav",
+  "dur": 4.563
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "That's a new picture every single millisecond.",
+  "visual": "\"1 frame = 1 ms\" with a stopwatch spinning",
+  "id": 57,
+  "file": "vo/057.wav",
+  "dur": 2.626
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "The catch is it runs at 1080p, and your PC would need to make a thousand frames per second, which almost no game can do.",
+  "visual": "\"1080p\" label; GPU exploding into confetti",
+  "id": 58,
+  "file": "vo/058.wav",
+  "dur": 8.083
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "At this point, the monitor is faster than your eyes, your reaction time, and probably your internet.",
+  "visual": "Eye \u2717, brain \u2717, wifi router \u2717, all crossed out",
+  "id": 59,
+  "file": "vo/059.wav",
+  "dur": 5.775
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "Now, should you buy a 1000 hertz monitor?",
+  "visual": "Question card",
+  "id": 60,
+  "file": "vo/060.wav",
+  "dur": 2.556
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "No. Unless you're a pro, or you just want to say you own the fastest monitor on the planet, which, to be fair, is a pretty good flex.",
+  "visual": "Stick figure posing with sunglasses next to the monitor, \"*flex*\"",
+  "id": 61,
+  "file": "vo/061.wav",
+  "dur": 8.186
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "So, quick summary. Just for work or school, 60 is fine. Console or everyday smoothness, go 120. PC gaming, get 144 to 180. Competitive shooters, 240. And anything above that is for pros and show-offs.",
+  "visual": "Ladder of all tiers with a stick figure at each step; tick next to 144\u2013180 \"Best for most people\"",
+  "id": 62,
+  "file": "vo/062.wav",
+  "dur": 17.465
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "And whatever you buy, go into your settings and actually turn it on.",
+  "visual": "Windows display settings, cursor clicking the refresh rate dropdown, \"*click*\"",
+  "id": 63,
+  "file": "vo/063.wav",
+  "dur": 3.729
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "But refresh rate is only half the story. The other half is what's actually making those frames...",
+  "visual": "Stick figure pointing up, \"watch this..\"",
+  "id": 64,
+  "file": "vo/064.wav",
+  "dur": 5.739
+ }
+]
