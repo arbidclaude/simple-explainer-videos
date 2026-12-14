@@ -1,0 +1,8 @@
+node_modules/
+out/
+renders/
+*.mp4
+engine/public/vo/
+__pycache__/
+.DS_Store
+models/
