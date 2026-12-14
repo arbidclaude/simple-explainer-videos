@@ -35,7 +35,19 @@ cd engine && npx remotion studio
 ```
 
 ```bash
-cd engine && npx remotion render RefreshRates out/refresh-rates.mp4
+cd engine && npx remotion render RefreshRates ../out/refresh-rates-raw.mp4
+```
+
+Remotion's mix comes out around −24 LUFS, too quiet for YouTube. Normalize it to −14 LUFS without re-encoding the video:
+
+```bash
+ffmpeg -i out/refresh-rates-raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k out/refresh-rates.mp4
+```
+
+Before a full render, check every scene's layout with one still per beat:
+
+```bash
+cd engine && node stills.mjs <list-of-"beat frame"-lines.txt> <out-dir>
 ```
 
 ## Studying a new reference video
