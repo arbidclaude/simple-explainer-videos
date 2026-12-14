@@ -12,7 +12,7 @@ export type Beat = {
 
 // ---------- small helpers ----------
 const fig = (x: number, pose = "stand", expression = "neutral", keys: any[] = [], o: any = {}) => ({
-  x, pose, expression, keys, scale: 0.85, ...o,
+  x, pose, expression, keys, scale: 1, ...o,
 });
 const icon = (name: string, x: number, y: number, appear = 0, size = 90, color = "accent", label?: string) => ({
   type: "icon", name, x, y, appear, size, color, ...(label ? { label } : {}),
@@ -148,13 +148,13 @@ const Staircase: React.FC<{ t: number; at: number }> = ({ t, at }) => {
 const ms = (hz: number) => (1000 / hz).toFixed(1);
 
 /** "1 frame = X ms" with a stopwatch, used in several chapters. */
-const FrameTime = (hz: number, text?: string): Beat => ({
+const FrameTime = (hz: number, text?: string, value?: string): Beat => ({
   stick: () => ({ actors: [fig(200, "point", "neutral")] }),
   ov: (t) => (
     <g>
       <Pop t={t} at={0.1} x={470} y={360}><Stopwatch t={t} r={85} speed={hz * 6} /></Pop>
       <Label t={t} at={0.5} x={840} y={330} text={text ?? "1 frame ="} size={52} />
-      <Label t={t} at={0.9} x={840} y={410} text={`${ms(hz)} ms`} size={78} weight={700} color={RED} />
+      <Label t={t} at={0.9} x={840} y={410} text={value ?? `${ms(hz)} ms`} size={78} weight={700} color={RED} />
     </g>
   ),
 });
@@ -249,7 +249,7 @@ export const BEATS: Beat[] = [
         <Label t={t} at={0.3} x={700} y={240} text="Refresh rate" size={64} weight={700} />
         <Label t={t} at={2.6} x={700} y={370} text="measured in Hz" size={56} color={RED} weight={700} />
         <Label t={t} at={3.6} x={700} y={470} text="(pictures per second)" size={40} />
-        <MarkerCircle t={t} at={3.0} x={760} y={370} rx={60} ry={42} />
+        <MarkerCircle t={t} at={3.0} x={856} y={370} rx={50} ry={40} />
       </g>
     ),
   },
@@ -260,12 +260,12 @@ export const BEATS: Beat[] = [
         <Pop t={t} at={0.1} x={360} y={300}>
           <Monitor w={380} h={220} id="b3a"><Dots n={60} cols={10} w={380} h={220} t={t} at={0.4} /></Monitor>
         </Pop>
-        <Label t={t} at={0.3} x={360} y={470} text="60 Hz = 60 pictures" size={38} />
+        <Label t={t} at={0.3} x={360} y={505} text="60 Hz = 60 pictures" size={38} />
         <Pop t={t} at={d * 0.5} x={920} y={300}>
           <Monitor w={380} h={220} id="b3b"><Dots n={240} cols={20} w={380} h={220} t={t} at={d * 0.5 + 0.3} /></Monitor>
         </Pop>
-        <Label t={t} at={d * 0.5 + 0.2} x={920} y={470} text="240 Hz = 240 pictures" size={38} color={RED} />
-        <Label t={t} at={d * 0.5 + 0.5} x={640} y={570} text="every second" size={34} color="#6b7078" />
+        <Label t={t} at={d * 0.5 + 0.2} x={920} y={505} text="240 Hz = 240 pictures" size={38} color={RED} />
+        <Label t={t} at={d * 0.5 + 0.5} x={640} y={580} text="every second" size={34} color="#6b7078" />
       </g>
     ),
   },
@@ -410,9 +410,9 @@ export const BEATS: Beat[] = [
     ov: (t) => (
       <g>
         <Pop t={t} at={0.1} x={280} y={280}><Monitor w={300} h={180} id="b16a"><Ball t={t} w={300} h={180} fps={10} /></Monitor></Pop>
-        <Label t={t} at={0.3} x={280} y={440} text="60 Hz" size={40} />
+        <Label t={t} at={0.3} x={280} y={470} text="60 Hz" size={40} />
         <Pop t={t} at={0.4} x={1000} y={280}><Monitor w={300} h={180} id="b16b"><Ball t={t} w={300} h={180} fps={12} /></Monitor></Pop>
-        <Label t={t} at={0.6} x={1000} y={440} text="75 Hz" size={40} />
+        <Label t={t} at={0.6} x={1000} y={470} text="75 Hz" size={40} />
       </g>
     ),
   },
@@ -472,7 +472,6 @@ export const BEATS: Beat[] = [
         <Pop t={t} at={0.1} x={420} y={320}><HzBadge hz="120" w={230} /></Pop>
         <Pop t={t} at={d * 0.25} x={860} y={350}><HzBadge hz="100" w={170} /></Pop>
         <Label t={t} at={d * 0.55} x={860} y={500} text="the cheaper cousin" size={40} />
-        <Draw t={t} at={d * 0.5} d="M745 300 Q640 230 560 280" color={INK} width={4} />
       </g>
     ),
   },
@@ -482,7 +481,7 @@ export const BEATS: Beat[] = [
     ov: (t, d) => (
       <g>
         <Pop t={t} at={0} x={800} y={300}><Monitor w={400} h={230} id="b23"><Ball t={t} w={400} h={230} fps={7} /></Monitor></Pop>
-        <Label t={t} at={0.3} x={800} y={480} text="back to 60 Hz" size={42} />
+        <Label t={t} at={0.3} x={800} y={515} text="back to 60 Hz" size={42} />
       </g>
     ),
   },
@@ -524,9 +523,9 @@ export const BEATS: Beat[] = [
       <g>
         <Label t={t} at={0.1} x={640} y={130} text="1 frame = 6.9 ms" size={46} weight={700} color={RED} />
         <Pop t={t} at={d * 0.35} x={330} y={330}><Monitor w={360} h={210} id="b28a"><Ball t={t} w={360} h={210} fps={5} color={INK} r={20} /></Monitor></Pop>
-        <Label t={t} at={d * 0.4} x={330} y={500} text="60 Hz: teleporting" size={36} />
+        <Label t={t} at={d * 0.4} x={330} y={535} text="60 Hz: teleporting" size={36} />
         <Pop t={t} at={d * 0.6} x={950} y={330}><Monitor w={360} h={210} id="b28b"><Ball t={t} w={360} h={210} color={INK} r={20} /></Monitor></Pop>
-        <Label t={t} at={d * 0.65} x={950} y={500} text="144 Hz: smooth" size={36} color={GREEN} weight={700} />
+        <Label t={t} at={d * 0.65} x={950} y={535} text="144 Hz: smooth" size={36} color={GREEN} weight={700} />
       </g>
     ),
   },
@@ -603,9 +602,9 @@ export const BEATS: Beat[] = [
     ov: (t) => (
       <g>
         <Pop t={t} at={0.1} x={280} y={280}><Monitor w={300} h={180} id="b35a"><Ball t={t} w={300} h={180} /></Monitor></Pop>
-        <Label t={t} at={0.3} x={280} y={440} text="144 Hz" size={40} />
+        <Label t={t} at={0.3} x={280} y={470} text="144 Hz" size={40} />
         <Pop t={t} at={0.4} x={1000} y={280}><Monitor w={300} h={180} id="b35b"><Ball t={t} w={300} h={180} /></Monitor></Pop>
-        <Label t={t} at={0.6} x={1000} y={440} text="165 Hz" size={40} />
+        <Label t={t} at={0.6} x={1000} y={470} text="165 Hz" size={40} />
       </g>
     ),
   },
@@ -668,7 +667,7 @@ export const BEATS: Beat[] = [
             <circle cx={260 + Math.sin(t * 2 + 2) * 150} cy={145} r={24} fill="#3cc8ff" />
           </Monitor>
         </Pop>
-        <Label t={t} at={0.4} x={620} y={520} text="OLED + 240 Hz" size={48} weight={700} />
+        <Label t={t} at={0.4} x={620} y={550} text="OLED + 240 Hz" size={48} weight={700} />
         {[[300, 150], [960, 180], [930, 420]].map(([x, y], i) => (
           <Pop key={i} t={t} at={d * 0.6 + i * 0.2} x={x} y={y}>
             <path d="M0 -24 L7 -7 L24 0 L7 7 L0 24 L-7 7 L-24 0 L-7 -7 Z" fill={YELLOW} stroke={INK} strokeWidth={2} />
@@ -756,7 +755,7 @@ export const BEATS: Beat[] = [
     ),
   },
   // 51
-  FrameTime(540, "1 frame <"),
+  FrameTime(540, "1 frame =", "< 2 ms"),
   // 52 settings low + counter
   {
     stick: (d) => ({ props: [{ type: "counter", x: 960, y: 330, from: 90, to: 540, dur: 2.5, start: d * 0.45, suffix: " FPS", size: 80, color: "accent" }] }),
@@ -862,7 +861,7 @@ export const BEATS: Beat[] = [
       <g>
         <Label t={t} at={0.2} x={640} y={140} text="No." size={90} weight={700} color={RED} />
         <Pop t={t} at={d * 0.45} x={880} y={420}><Monitor w={260} h={150} id="b61"><Ball t={t} w={260} h={150} /></Monitor></Pop>
-        <Label t={t} at={d * 0.5} x={880} y={570} text="fastest on the planet" size={32} />
+        <Label t={t} at={d * 0.5} x={880} y={600} text="fastest on the planet" size={32} />
       </g>
     ),
   },
@@ -907,8 +906,8 @@ export const BEATS: Beat[] = [
           <g transform={`translate(${cx} ${cy})`}>
             <path d="M0 0 L0 44 L11 33 L20 52 L28 48 L19 30 L34 30 Z" fill="#fff" stroke={INK} strokeWidth={3} />
           </g>
-          {clicked ? <Label t={t} at={d * 0.55} x={880} y={300} text="*click*" size={34} /> : null}
-          {clicked ? <Tick t={t} at={d * 0.6} x={940} y={380} /> : null}
+          {clicked ? <Label t={t} at={d * 0.55} x={985} y={330} text="*click*" size={34} /> : null}
+          {clicked ? <Tick t={t} at={d * 0.6} x={990} y={395} /> : null}
         </g>
       );
     },
@@ -918,7 +917,7 @@ export const BEATS: Beat[] = [
     stick: () => ({ actors: [fig(620, "point_up", "happy", [], { scale: 1.1 })] }),
     ov: (t, d) => (
       <g>
-        <Label t={t} at={d * 0.55} x={560} y={200} text="watch this.." size={36} />
+        <Label t={t} at={d * 0.55} x={600} y={265} text="watch this.." size={36} />
         <Pop t={t} at={d * 0.3} x={900} y={260}><GPU w={200} spin={t * 200} /></Pop>
         <Label t={t} at={d * 0.4} x={900} y={360} text="?" size={80} weight={700} color={BLUE} />
       </g>
