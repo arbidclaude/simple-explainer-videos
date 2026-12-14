@@ -2,6 +2,7 @@ import { Composition, staticFile } from "remotion";
 import { loadFont } from "@remotion/fonts";
 import { RefreshRates, FPS, buildTimeline } from "./Video";
 import { Thumbnail } from "./Thumbnail";
+import { Logo } from "./Logo";
 
 // Comic Neue (SIL Open Font License), served from public/fonts so rendering needs no network.
 loadFont({ family: "Comic Neue", url: staticFile("fonts/comic-neue-latin-400-normal.woff2"), weight: "400" });
@@ -11,6 +12,8 @@ export const RemotionRoot: React.FC = () => {
   const { total } = buildTimeline();
   return (
     <>
+    <Composition id="LogoAvatar" component={Logo} defaultProps={{ variant: "avatar" as const }} durationInFrames={1} fps={FPS} width={800} height={800} />
+    <Composition id="LogoLockup" component={Logo} defaultProps={{ variant: "lockup" as const }} durationInFrames={1} fps={FPS} width={1600} height={600} />
     <Composition id="ThumbVersus" component={Thumbnail} defaultProps={{ variant: "versus" as const }} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="ThumbLadder" component={Thumbnail} defaultProps={{ variant: "ladder" as const }} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition
