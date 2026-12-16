@@ -3,6 +3,7 @@ import { AbsoluteFill } from "remotion";
 import { Stick } from "./Stick";
 import { FONT, HzBadge, INK, MarkerCircle, RED, YELLOW } from "./kit";
 import { Medal } from "./psu/kit";
+import { Mouse } from "./polling/kit";
 
 const T = 20; // a moment after every pop-in and marker stroke has finished
 
@@ -63,6 +64,20 @@ const PsuThumb: React.FC = () => (
   </svg>
 );
 
-export const Thumbnail: React.FC<{ variant: "versus" | "ladder" | "psu" }> = ({ variant }) => (
-  <AbsoluteFill style={{ backgroundColor: "#fff" }}>{variant === "versus" ? <VersusThumb /> : variant === "ladder" ? <LadderThumb /> : <PsuThumb />}</AbsoluteFill>
+/** Polling video: a normal 1000 Hz mouse vs a huge circled 8000 Hz one, figure in between. */
+const PollThumb: React.FC = () => (
+  <svg viewBox="0 0 1280 720" width="100%" height="100%">
+    <rect width={1280} height={720} fill="#fff" />
+    <g transform="translate(230 470) rotate(-8)"><Mouse rate="1000" w={190} /></g>
+    <g transform="translate(990 450) rotate(6)"><Mouse rate="8000" w={300} /></g>
+    <g transform="scale(2)"><MarkerCircle t={T} at={0} x={495} y={232} rx={110} ry={128} color={RED} seed="thumbQ" /></g>
+    <Stick look="thumbds" t={T} dur={T} T={0} scene={{ ground_y: 700, actors: [{ x: 560, pose: "surprised", expression: "surprised", scale: 1.3, face: "right" }] }} />
+    <Big x={560} y={88} size={112}>WORTH IT?</Big>
+  </svg>
+);
+
+export const Thumbnail: React.FC<{ variant: "versus" | "ladder" | "psu" | "poll" }> = ({ variant }) => (
+  <AbsoluteFill style={{ backgroundColor: "#fff" }}>
+    {variant === "versus" ? <VersusThumb /> : variant === "ladder" ? <LadderThumb /> : variant === "psu" ? <PsuThumb /> : <PollThumb />}
+  </AbsoluteFill>
 );
