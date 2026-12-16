@@ -1,6 +1,10 @@
 import { Composition, staticFile } from "remotion";
 import { loadFont } from "@remotion/fonts";
-import { RefreshRates, FPS, buildTimeline } from "./Video";
+import { RefreshRates, FPS, buildTimeline, makeVideo, BeatData } from "./Video";
+import psuBeats from "./psu/beats.json";
+import { PSU_BEATS } from "./psu/scenes";
+
+const psu = makeVideo(psuBeats as BeatData[], PSU_BEATS, "ds");
 import { Thumbnail } from "./Thumbnail";
 import { Logo } from "./Logo";
 
@@ -12,6 +16,7 @@ export const RemotionRoot: React.FC = () => {
   const { total } = buildTimeline();
   return (
     <>
+    <Composition id="PsuRatings" component={psu.Comp} durationInFrames={psu.total} fps={FPS} width={1920} height={1080} />
     <Composition id="LogoAvatar" component={Logo} defaultProps={{ variant: "avatar" as const }} durationInFrames={1} fps={FPS} width={800} height={800} />
     <Composition id="LogoLockup" component={Logo} defaultProps={{ variant: "lockup" as const }} durationInFrames={1} fps={FPS} width={1600} height={600} />
     <Composition id="Banner" component={Logo} defaultProps={{ variant: "banner" as const }} durationInFrames={1} fps={FPS} width={2560} height={1440} />

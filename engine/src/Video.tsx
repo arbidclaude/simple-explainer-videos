@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame } from "remotion";
 import beatsData from "./beats.json";
-import { BEATS } from "./scenes";
+import { BEATS, Beat } from "./scenes";
 import { Stick } from "./Stick";
 import { FONT, INK, Sticker, Txt, clamp01, easeOut } from "./kit";
 
@@ -11,13 +11,12 @@ const GAP = 0.35; // pause after each line
 const CHAPTER = 1.4; // sticker transition between chapters
 const TAIL = 1.2;
 
-type BeatData = { id: number; chapter: string; text: string; file: string; dur: number };
-const beats = beatsData as BeatData[];
+export type BeatData = { id: number; chapter: string; text: string; file: string; dur: number };
 
 export type Slot = { kind: "beat"; beat: BeatData; start: number; len: number } | { kind: "chapter"; chapter: string; next: string[]; start: number; len: number };
 
 /** Lays every line and chapter transition out on the timeline (in frames). */
-export const buildTimeline = () => {
+export const timelineFor = (beats: BeatData[]) => {
   const slots: Slot[] = [];
   let t = LEAD;
   const chapters = Array.from(new Set(beats.map((b) => b.chapter)));
@@ -48,14 +47,14 @@ const PinnedTitle: React.FC<{ text: string }> = ({ text }) => (
   </Txt>
 );
 
-const BeatView: React.FC<{ beat: BeatData; len: number }> = ({ beat, len }) => {
+const BeatView: React.FC<{ beat: BeatData; len: number; scenes: Beat[]; look: string }> = ({ beat, len, scenes, look }) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
   const d = len / FPS;
-  const def = BEATS[beat.id] ?? {};
+  const def = scenes[beat.id] ?? {};
   return (
     <Stage>
-      {def.stick ? <Stick scene={def.stick(d)} t={t} dur={d} T={t} /> : null}
+      {def.stick ? <Stick scene={def.stick(d)} t={t} dur={d} T={t} look={look} /> : null}
       {def.ov ? def.ov(t, d) : null}
       <PinnedTitle text={beat.chapter} />
     </Stage>
@@ -86,15 +85,16 @@ const ChapterView: React.FC<{ chapter: string; next: string[]; len: number }> = 
   );
 };
 
-export const RefreshRates: React.FC = () => {
-  const { slots } = buildTimeline();
-  return (
+/** One full explainer: every line with its scene, chapter stickers between chapters, music underneath. */
+export const makeVideo = (beats: BeatData[], scenes: Beat[], look = "yt") => {
+  const timeline = timelineFor(beats);
+  const Comp: React.FC = () => (
     <AbsoluteFill style={{ backgroundColor: "#ffffff" }}>
       <Audio src={staticFile("music.wav")} volume={0.12} loop />
-      {slots.map((s, i) =>
+      {timeline.slots.map((s, i) =>
         s.kind === "beat" ? (
           <Sequence key={i} from={s.start} durationInFrames={s.len} name={`${s.beat.id} ${s.beat.text.slice(0, 30)}`}>
-            <BeatView beat={s.beat} len={s.len} />
+            <BeatView beat={s.beat} len={s.len} scenes={scenes} look={look} />
             <Audio src={staticFile(s.beat.file)} />
           </Sequence>
         ) : (
@@ -106,4 +106,9 @@ export const RefreshRates: React.FC = () => {
       )}
     </AbsoluteFill>
   );
+  return { Comp, total: timeline.total, timeline };
 };
+
+const refresh = makeVideo(beatsData as BeatData[], BEATS);
+export const RefreshRates = refresh.Comp;
+export const buildTimeline = () => refresh.timeline;

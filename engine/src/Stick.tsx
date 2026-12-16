@@ -25,6 +25,8 @@ const lib: any = {
 };
 // Heavier lines for thumbnails, which are seen small.
 lib.styles.thumb = { ...lib.styles.yt, stroke: 9, wobble: 1.2, boil: false };
+// The Doodle Specs mascot: the same figure wearing round glasses.
+lib.styles.ds = { ...lib.styles.yt, specs: true };
 
 export type StickScene = {
   actors?: any[];

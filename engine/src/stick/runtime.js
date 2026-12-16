@@ -380,6 +380,19 @@
     var gap = r * 0.34, er = Math.max(1.6, r * 0.11);
     // A blink every few seconds keeps a still figure alive.
     var blink = !ctx.still && ((st.t + (hash(st.key) % 30) / 10) % 3.7) < 0.12;
+    // Doodle Specs addition (not in upstream Sticklore): round glasses around the eyes.
+    if (ctx.style.specs) {
+      var lr = gap * 0.86, lw = Math.max(1.4, ctx.style.stroke * 0.5 * Math.sqrt(sc));
+      [-1, 1].forEach(function (sgn) {
+        out += '<circle cx="' + f(cx + sgn * gap) + '" cy="' + f(eyeY) + '" r="' + f(lr) + '" fill="#dfe8ff" stroke="' +
+          color + '" stroke-width="' + f(lw) + '"/>';
+      });
+      out += '<path d="M' + f(cx - gap + lr) + " " + f(eyeY) + "Q" + f(cx) + " " + f(eyeY - lr * 0.5) + " " + f(cx + gap - lr) + " " + f(eyeY) +
+        '" fill="none" stroke="' + color + '" stroke-width="' + f(lw) + '" stroke-linecap="round"/>';
+      var bx = cx - fc * (gap + lr), hx0 = st.sk.head[0] - fc * r * 0.8;
+      out += '<path d="M' + f(bx) + " " + f(eyeY) + "L" + f(hx0) + " " + f(eyeY - r * 0.08) +
+        '" fill="none" stroke="' + color + '" stroke-width="' + f(lw) + '" stroke-linecap="round"/>';
+    }
     [-1, 1].forEach(function (sgn) {
       var ex = cx + sgn * gap;
       if (blink) {

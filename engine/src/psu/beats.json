@@ -1,0 +1,378 @@
+[
+ {
+  "chapter": "POWER SUPPLY",
+  "text": "Every PC has a box inside that nobody really thinks about. The power supply.",
+  "visual": "Stick figure pointing at a PC tower; the power supply box at the bottom gets circled",
+  "id": 0,
+  "file": "psu/vo/000.wav",
+  "dur": 5.328
+ },
+ {
+  "chapter": "POWER SUPPLY",
+  "text": "Its job is simple. It takes electricity from the wall and turns it into the kind your PC parts can actually use.",
+  "visual": "Wall socket \u2192 power supply \u2192 arrows to the CPU, graphics card and fans",
+  "id": 1,
+  "file": "psu/vo/001.wav",
+  "dur": 7.236
+ },
+ {
+  "chapter": "POWER SUPPLY",
+  "text": "But here's the catch. It can't pass all of it on. Some of the electricity gets lost along the way, and turns into heat.",
+  "visual": "Lightning bolts flow in; some drift up out of the box as wavy heat lines",
+  "id": 2,
+  "file": "psu/vo/002.wav",
+  "dur": 7.035
+ },
+ {
+  "chapter": "POWER SUPPLY",
+  "text": "More heat means louder fans, a warmer room, and a slightly bigger electricity bill.",
+  "visual": "Spinning fan, thermometer going up, a bill",
+  "id": 3,
+  "file": "psu/vo/003.wav",
+  "dur": 5.439
+ },
+ {
+  "chapter": "POWER SUPPLY",
+  "text": "So how do you know how much a power supply wastes? That's what the medals on the box are for. Bronze, Silver, Gold, and so on.",
+  "visual": "Power supply box with a medal sticker; a row of medals",
+  "id": 4,
+  "file": "psu/vo/004.wav",
+  "dur": 8.086
+ },
+ {
+  "chapter": "POWER SUPPLY",
+  "text": "They come from a program called 80 Plus, and every medal answers one question: out of every 100 watts from the wall, how many actually reach your PC?",
+  "visual": "10 by 10 grid of lightning bolts, \"how many make it?\"",
+  "id": 5,
+  "file": "psu/vo/005.wav",
+  "dur": 9.95
+ },
+ {
+  "chapter": "POWER SUPPLY",
+  "text": "A watt is just a unit of power. A gaming PC might use around 400 of them while you play.",
+  "visual": "\"400 watts\" next to a stick figure gaming",
+  "id": 6,
+  "file": "psu/vo/006.wav",
+  "dur": 6.472
+ },
+ {
+  "chapter": "POWER SUPPLY",
+  "text": "The numbers in this video are for a power supply running at about half its limit, because that's where they work best.",
+  "visual": "A gauge with the needle at the middle, \"half load\"",
+  "id": 7,
+  "file": "psu/vo/007.wav",
+  "dur": 6.568
+ },
+ {
+  "chapter": "POWER SUPPLY",
+  "text": "So let's climb the medals, from the cheapest box to the one that barely gets warm.",
+  "visual": "Stick figure at the bottom of a ladder of medals",
+  "id": 8,
+  "file": "psu/vo/008.wav",
+  "dur": 4.68
+ },
+ {
+  "chapter": "80 PLUS",
+  "text": "The first level is just called 80 Plus. People also call it White, because its sticker is plain white.",
+  "visual": "White medal, \"the starter\"",
+  "id": 9,
+  "file": "psu/vo/009.wav",
+  "dur": 6.404
+ },
+ {
+  "chapter": "80 PLUS",
+  "text": "Out of every 100 watts from the wall, at least 80 reach your PC. The other 20 turn into heat.",
+  "visual": "The 100-bolt grid: 80 stay, 20 float up as heat",
+  "id": 10,
+  "file": "psu/vo/010.wav",
+  "dur": 6.715
+ },
+ {
+  "chapter": "80 PLUS",
+  "text": "So if your PC needs 400 watts, this power supply pulls about 500 from the wall, and wastes 100 as heat. That's like leaving an old light bulb switched on inside your case.",
+  "visual": "Wall 500 \u2192 PC 400, 100 heat; glowing light bulb",
+  "id": 11,
+  "file": "psu/vo/011.wav",
+  "dur": 12.717
+ },
+ {
+  "chapter": "80 PLUS",
+  "text": "Now, should you buy an 80 Plus power supply?",
+  "visual": "Question card with the white medal",
+  "id": 12,
+  "file": "psu/vo/012.wav",
+  "dur": 2.511
+ },
+ {
+  "chapter": "80 PLUS",
+  "text": "Only for a cheap office PC that doesn't use much power. For anything with a graphics card, go higher.",
+  "visual": "Office PC tick, gaming PC cross",
+  "id": 13,
+  "file": "psu/vo/013.wav",
+  "dur": 6.508
+ },
+ {
+  "chapter": "BRONZE",
+  "text": "Bronze is where most budget power supplies start.",
+  "visual": "Bronze medal, \"budget\"",
+  "id": 14,
+  "file": "psu/vo/014.wav",
+  "dur": 2.644
+ },
+ {
+  "chapter": "BRONZE",
+  "text": "Out of every 100 watts, 85 reach your PC, and 15 turn into heat.",
+  "visual": "Grid: 85 stay, 15 float up",
+  "id": 15,
+  "file": "psu/vo/015.wav",
+  "dur": 5.526
+ },
+ {
+  "chapter": "BRONZE",
+  "text": "For our 400 watt gaming PC, that's about 470 from the wall, and 70 wasted. Already a lot less heat.",
+  "visual": "Wall 470 \u2192 PC 400, 70 heat",
+  "id": 16,
+  "file": "psu/vo/016.wav",
+  "dur": 8.383
+ },
+ {
+  "chapter": "BRONZE",
+  "text": "Now, should you buy a Bronze power supply?",
+  "visual": "Question card with the bronze medal",
+  "id": 17,
+  "file": "psu/vo/017.wav",
+  "dur": 2.271
+ },
+ {
+  "chapter": "BRONZE",
+  "text": "Yes, if you're on a tight budget. Just pick a model with good reviews, because a badly built power supply can damage your other parts.",
+  "visual": "Budget build tick; cheap no-name box with a red cross and sparks",
+  "id": 18,
+  "file": "psu/vo/018.wav",
+  "dur": 8.458
+ },
+ {
+  "chapter": "SILVER",
+  "text": "Silver gets 88 out of every 100 watts to your PC, so only 12 become heat.",
+  "visual": "Silver medal, grid: 88 stay, 12 float up",
+  "id": 19,
+  "file": "psu/vo/019.wav",
+  "dur": 5.932
+ },
+ {
+  "chapter": "SILVER",
+  "text": "Here's the funny part. You'll almost never see a Silver power supply in stores.",
+  "visual": "Store shelf full of Gold boxes, one empty Silver spot",
+  "id": 20,
+  "file": "psu/vo/020.wav",
+  "dur": 4.773
+ },
+ {
+  "chapter": "SILVER",
+  "text": "Most companies skip it and go straight to Gold, probably because Gold looks a lot better on the box.",
+  "visual": "Silver medal crossed out, arrow to Gold",
+  "id": 21,
+  "file": "psu/vo/021.wav",
+  "dur": 6.266
+ },
+ {
+  "chapter": "SILVER",
+  "text": "Now, should you buy a Silver power supply?",
+  "visual": "Question card with the silver medal",
+  "id": 22,
+  "file": "psu/vo/022.wav",
+  "dur": 2.214
+ },
+ {
+  "chapter": "SILVER",
+  "text": "If you find a good one at a good price, sure. But you probably won't, so let's keep going.",
+  "visual": "Stick figure searching with a magnifying glass, shrugging",
+  "id": 23,
+  "file": "psu/vo/023.wav",
+  "dur": 5.034
+ },
+ {
+  "chapter": "GOLD",
+  "text": "Gold is the one you see everywhere.",
+  "visual": "Gold medal, \"the popular one\"",
+  "id": 24,
+  "file": "psu/vo/024.wav",
+  "dur": 2.012
+ },
+ {
+  "chapter": "GOLD",
+  "text": "Out of every 100 watts, 90 reach your PC, and only 10 become heat.",
+  "visual": "Grid: 90 stay, 10 float up",
+  "id": 25,
+  "file": "psu/vo/025.wav",
+  "dur": 5.201
+ },
+ {
+  "chapter": "GOLD",
+  "text": "Our 400 watt PC now pulls about 445 from the wall. Compared to the plain 80 Plus box, that's 55 fewer watts turning into heat.",
+  "visual": "Wall 445 \u2192 PC 400, 45 heat; \"55 W less heat than 80 Plus\"",
+  "id": 26,
+  "file": "psu/vo/026.wav",
+  "dur": 10.919
+ },
+ {
+  "chapter": "GOLD",
+  "text": "So how much money does that save? Say you game 4 hours every day. Going from Bronze to Gold saves you about 6 dollars a year.",
+  "visual": "Calendar \"4 hours a day\", bill \"about $6 a year\"",
+  "id": 27,
+  "file": "psu/vo/027.wav",
+  "dur": 8.395
+ },
+ {
+  "chapter": "GOLD",
+  "text": "So you're not really buying Gold to save money. You're buying it because it runs cooler and quieter, and good Gold models cost only a little more than Bronze ones.",
+  "visual": "Fan slowing down, stick figure relaxed",
+  "id": 28,
+  "file": "psu/vo/028.wav",
+  "dur": 9.864
+ },
+ {
+  "chapter": "GOLD",
+  "text": "Now, should you buy a Gold power supply?",
+  "visual": "Question card with the gold medal",
+  "id": 29,
+  "file": "psu/vo/029.wav",
+  "dur": 2.074
+ },
+ {
+  "chapter": "GOLD",
+  "text": "Yes. For most people building a gaming PC, Gold is the sweet spot.",
+  "visual": "Gold medal with a big circle and tick",
+  "id": 30,
+  "file": "psu/vo/030.wav",
+  "dur": 4.489
+ },
+ {
+  "chapter": "PLATINUM",
+  "text": "Platinum gets 92 out of every 100 watts to your PC. Only 8 become heat.",
+  "visual": "Platinum medal, grid: 92 stay, 8 float up",
+  "id": 31,
+  "file": "psu/vo/031.wav",
+  "dur": 5.873
+ },
+ {
+  "chapter": "PLATINUM",
+  "text": "Compared to Gold, that's just 2 more watts out of every 100.",
+  "visual": "Gold 90 vs Platinum 92, \"+2\"",
+  "id": 32,
+  "file": "psu/vo/032.wav",
+  "dur": 4.005
+ },
+ {
+  "chapter": "PLATINUM",
+  "text": "But Platinum power supplies usually cost quite a bit more.",
+  "visual": "Price tags: Gold $, Platinum $$$",
+  "id": 33,
+  "file": "psu/vo/033.wav",
+  "dur": 3.507
+ },
+ {
+  "chapter": "PLATINUM",
+  "text": "Now, should you buy a Platinum power supply?",
+  "visual": "Question card with the platinum medal",
+  "id": 34,
+  "file": "psu/vo/034.wav",
+  "dur": 2.347
+ },
+ {
+  "chapter": "PLATINUM",
+  "text": "Only if it's on sale for close to the Gold price, or your PC runs all day, every day, like for video editing or a home server.",
+  "visual": "Sale tag tick; computer running day and night",
+  "id": 35,
+  "file": "psu/vo/035.wav",
+  "dur": 8.63
+ },
+ {
+  "chapter": "TITANIUM",
+  "text": "Titanium is the top medal you'll find in normal stores.",
+  "visual": "Titanium medal, \"the top\"",
+  "id": 36,
+  "file": "psu/vo/036.wav",
+  "dur": 3.671
+ },
+ {
+  "chapter": "TITANIUM",
+  "text": "94 out of every 100 watts reach your PC. Only 6 turn into heat.",
+  "visual": "Grid: 94 stay, 6 float up",
+  "id": 37,
+  "file": "psu/vo/037.wav",
+  "dur": 5.415
+ },
+ {
+  "chapter": "TITANIUM",
+  "text": "It also has to stay efficient when your PC is barely doing anything, like sitting on the desktop. The other medals don't even test that.",
+  "visual": "Idle PC on the desktop, gauge needle near zero, tick",
+  "id": 38,
+  "file": "psu/vo/038.wav",
+  "dur": 8.447
+ },
+ {
+  "chapter": "TITANIUM",
+  "text": "There's an even higher level called Ruby, but that one's made for big data centers, not your PC.",
+  "visual": "Ruby medal next to rows of servers",
+  "id": 39,
+  "file": "psu/vo/039.wav",
+  "dur": 6.142
+ },
+ {
+  "chapter": "TITANIUM",
+  "text": "Now, should you buy a Titanium power supply?",
+  "visual": "Question card with the titanium medal",
+  "id": 40,
+  "file": "psu/vo/040.wav",
+  "dur": 2.567
+ },
+ {
+  "chapter": "TITANIUM",
+  "text": "For a normal gaming PC, no. You'd pay a lot more to save a few dollars a year. It makes sense for servers and computers that never turn off.",
+  "visual": "Big price tag vs \"a few $ a year\"; server tick",
+  "id": 41,
+  "file": "psu/vo/041.wav",
+  "dur": 9.301
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "So here's the whole ladder. 80, 85, 88, 90, 92, and 94 watts out of every 100.",
+  "visual": "All six medals climbing like stairs",
+  "id": 42,
+  "file": "psu/vo/042.wav",
+  "dur": 7.478
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "Budget build? Bronze. Most people? Gold. A PC that never turns off? Platinum or Titanium.",
+  "visual": "Labels under Bronze, Gold, Platinum and Titanium; Gold circled",
+  "id": 43,
+  "file": "psu/vo/043.wav",
+  "dur": 6.382
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "But remember, the medal only tells you how much power gets wasted. It doesn't tell you if the power supply is built well. So always check reviews for the exact model.",
+  "visual": "Gold box opened, messy insides; \"check reviews\"",
+  "id": 44,
+  "file": "psu/vo/044.wav",
+  "dur": 10.489
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "And the medal has nothing to do with how much power it can give. That's the wattage, the big number on the box, like 650 or 850 watts.",
+  "visual": "Box with \"850 W\" circled",
+  "id": 45,
+  "file": "psu/vo/045.wav",
+  "dur": 9.986
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "That's a whole other question... so watch this.",
+  "visual": "Stick figure pointing up: \"watch this..\"",
+  "id": 46,
+  "file": "psu/vo/046.wav",
+  "dur": 2.548
+ }
+]

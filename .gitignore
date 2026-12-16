@@ -6,3 +6,4 @@ engine/public/vo/
 __pycache__/
 .DS_Store
 models/
+engine/public/*/vo/

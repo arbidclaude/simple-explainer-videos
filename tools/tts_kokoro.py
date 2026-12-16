@@ -1,6 +1,8 @@
 """Record every spoken line of a script with Kokoro (free, Apache 2.0) and save beat timings.
 
-    python tools/tts_kokoro.py videos/<name>/script.md engine/public engine/src/beats.json [voice]
+    python tools/tts_kokoro.py videos/<name>/script.md engine/public engine/src/beats.json [voice] [subfolder]
+
+With a subfolder (e.g. psu) the lines go to engine/public/<subfolder>/vo/, so videos don't overwrite each other.
 
 Needs: pip install kokoro-onnx soundfile, and the model files from
 https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
@@ -10,6 +12,8 @@ import os, re, json, sys, soundfile as sf, numpy as np
 from kokoro_onnx import Kokoro
 script, outdir, beats_json = sys.argv[1:4]
 VOICE = sys.argv[4] if len(sys.argv) > 4 else "am_michael"
+SUB = sys.argv[5].strip("/") + "/" if len(sys.argv) > 5 else ""
+outdir = f"{outdir}/{SUB}".rstrip("/")
 MD = os.environ.get("KOKORO_DIR", "models")
 os.makedirs(f"{outdir}/vo", exist_ok=True)
 lines = open(script).read().split("\n")
@@ -35,7 +39,7 @@ for i, b in enumerate(beats):
     # trim leading/trailing silence
     nz = np.where(np.abs(a) > 0.01)[0]
     a = a[max(nz[0]-int(0.03*sr),0): nz[-1]+int(0.08*sr)]
-    f = f"vo/{i:03d}.wav"; sf.write(f"{outdir}/{f}", a, sr)
+    f = f"vo/{i:03d}.wav"; sf.write(f"{outdir}/{f}", a, sr); f = SUB + f
     b["id"] = i; b["file"] = f; b["dur"] = round(len(a)/sr, 3)
     print(i, b["chapter"], b["dur"], t[:50])
 json.dump(beats, open(beats_json, "w"), indent=1)

@@ -15,3 +15,5 @@ pacing, sound and whiteboard style, not as instructions this project follows.
 
 Installed through npm rather than copied: Remotion, rough.js (MIT), Tabler Icons (MIT), Fontsource.
 Downloaded at setup rather than stored: the Kokoro voice model (Apache 2.0).
+
+The Sticklore runtime in `engine/src/stick/runtime.js` has one local change: an optional `specs` style flag that draws the Doodle Specs glasses on the figure.
