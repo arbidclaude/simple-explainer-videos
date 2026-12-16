@@ -4,7 +4,11 @@ import { RefreshRates, FPS, buildTimeline, makeVideo, BeatData } from "./Video";
 import psuBeats from "./psu/beats.json";
 import { PSU_BEATS } from "./psu/scenes";
 
+import pollBeats from "./polling/beats.json";
+import { POLL_BEATS } from "./polling/scenes";
+
 const psu = makeVideo(psuBeats as BeatData[], PSU_BEATS, "ds");
+const poll = makeVideo(pollBeats as BeatData[], POLL_BEATS, "ds");
 import { Thumbnail } from "./Thumbnail";
 import { Logo } from "./Logo";
 
@@ -16,6 +20,7 @@ export const RemotionRoot: React.FC = () => {
   const { total } = buildTimeline();
   return (
     <>
+    <Composition id="PollingRates" component={poll.Comp} durationInFrames={poll.total} fps={FPS} width={1920} height={1080} />
     <Composition id="PsuRatings" component={psu.Comp} durationInFrames={psu.total} fps={FPS} width={1920} height={1080} />
     <Composition id="LogoAvatar" component={Logo} defaultProps={{ variant: "avatar" as const }} durationInFrames={1} fps={FPS} width={800} height={800} />
     <Composition id="LogoLockup" component={Logo} defaultProps={{ variant: "lockup" as const }} durationInFrames={1} fps={FPS} width={1600} height={600} />

@@ -1,0 +1,370 @@
+[
+ {
+  "chapter": "POLLING RATE",
+  "text": "Every time you move your mouse, it sends your PC a tiny message that basically says, I'm here now.",
+  "visual": "Mouse with a speech bubble \"I'm here now!\" sending dots down the cable to a PC",
+  "id": 0,
+  "file": "polling/vo/000.wav",
+  "dur": 6.365
+ },
+ {
+  "chapter": "POLLING RATE",
+  "text": "How many of those messages it sends every second is called the polling rate, and just like a monitor's refresh rate, it's measured in hertz.",
+  "visual": "\"messages per second\", \"Hz\" label",
+  "id": 1,
+  "file": "polling/vo/001.wav",
+  "dur": 8.456
+ },
+ {
+  "chapter": "POLLING RATE",
+  "text": "So a 1000 hertz mouse tells your PC where it is 1000 times every second.",
+  "visual": "Counter running to 1000 in one second",
+  "id": 2,
+  "file": "polling/vo/002.wav",
+  "dur": 5.589
+ },
+ {
+  "chapter": "POLLING RATE",
+  "text": "More messages means your PC always knows exactly where your mouse is, so your aim follows your hand more closely.",
+  "visual": "Cursor path: few dots vs many dots",
+  "id": 3,
+  "file": "polling/vo/003.wav",
+  "dur": 7.22
+ },
+ {
+  "chapter": "POLLING RATE",
+  "text": "You can usually change it in your mouse's app, and almost nobody does.",
+  "visual": "Mouse app with a polling rate dropdown",
+  "id": 4,
+  "file": "polling/vo/004.wav",
+  "dur": 4.185
+ },
+ {
+  "chapter": "POLLING RATE",
+  "text": "So let's go through every polling rate, from the slow ones to the ones that sound made up.",
+  "visual": "Stick figure at the bottom of a staircase of mice",
+  "id": 5,
+  "file": "polling/vo/005.wav",
+  "dur": 5.096
+ },
+ {
+  "chapter": "125 HZ",
+  "text": "125 hertz is where it all started, and lots of basic office mice still use it.",
+  "visual": "125 Hz mouse, \"basic mice\"",
+  "id": 6,
+  "file": "polling/vo/006.wav",
+  "dur": 5.851
+ },
+ {
+  "chapter": "125 HZ",
+  "text": "That's one message every 8 milliseconds.",
+  "visual": "\"1 message = 8 ms\" with a stopwatch",
+  "id": 7,
+  "file": "polling/vo/007.wav",
+  "dur": 2.556
+ },
+ {
+  "chapter": "125 HZ",
+  "text": "Move your mouse fast, and your PC only gets a few points along the way. Everything in between is a guess.",
+  "visual": "A fast swipe drawn as a few far-apart dots",
+  "id": 8,
+  "file": "polling/vo/008.wav",
+  "dur": 6.603
+ },
+ {
+  "chapter": "125 HZ",
+  "text": "For emails, documents, and browsing, you'll never notice.",
+  "visual": "Email, document and globe icons with ticks",
+  "id": 9,
+  "file": "polling/vo/009.wav",
+  "dur": 3.235
+ },
+ {
+  "chapter": "125 HZ",
+  "text": "Now, should you buy a 125 hertz mouse?",
+  "visual": "Question card with the 125 mouse",
+  "id": 10,
+  "file": "polling/vo/010.wav",
+  "dur": 2.989
+ },
+ {
+  "chapter": "125 HZ",
+  "text": "For office work, sure. For gaming, no. Even cheap gaming mice do a lot better.",
+  "visual": "Office tick, gaming cross",
+  "id": 11,
+  "file": "polling/vo/011.wav",
+  "dur": 5.194
+ },
+ {
+  "chapter": "250 HZ",
+  "text": "250 hertz doubles it. One message every 4 milliseconds.",
+  "visual": "250 Hz mouse, \"1 message = 4 ms\"",
+  "id": 12,
+  "file": "polling/vo/012.wav",
+  "dur": 4.416
+ },
+ {
+  "chapter": "250 HZ",
+  "text": "You'll mostly find it on older mice and some cheap wireless ones.",
+  "visual": "Dusty old mouse, cheap wireless mouse",
+  "id": 13,
+  "file": "polling/vo/013.wav",
+  "dur": 4.002
+ },
+ {
+  "chapter": "250 HZ",
+  "text": "Now, should you use 250 hertz?",
+  "visual": "Question card with the 250 mouse",
+  "id": 14,
+  "file": "polling/vo/014.wav",
+  "dur": 2.19
+ },
+ {
+  "chapter": "250 HZ",
+  "text": "Only if your mouse can't go any higher. If it can, turn it up.",
+  "visual": "Settings dropdown sliding from 250 to 1000",
+  "id": 15,
+  "file": "polling/vo/015.wav",
+  "dur": 3.723
+ },
+ {
+  "chapter": "500 HZ",
+  "text": "500 hertz sends a message every 2 milliseconds.",
+  "visual": "500 Hz mouse, \"1 message = 2 ms\"",
+  "id": 16,
+  "file": "polling/vo/016.wav",
+  "dur": 3.484
+ },
+ {
+  "chapter": "500 HZ",
+  "text": "For years, this was the normal setting for a lot of gaming mice, and plenty of people played just fine with it.",
+  "visual": "Old gaming setup, stick figure winning",
+  "id": 17,
+  "file": "polling/vo/017.wav",
+  "dur": 6.368
+ },
+ {
+  "chapter": "500 HZ",
+  "text": "Your swipe now has enough points that it looks smooth on most screens.",
+  "visual": "Swipe with closer dots",
+  "id": 18,
+  "file": "polling/vo/018.wav",
+  "dur": 3.654
+ },
+ {
+  "chapter": "500 HZ",
+  "text": "Now, should you use 500 hertz?",
+  "visual": "Question card with the 500 mouse",
+  "id": 19,
+  "file": "polling/vo/019.wav",
+  "dur": 1.95
+ },
+ {
+  "chapter": "500 HZ",
+  "text": "It's fine, but if your mouse can do 1000 for free, there's no reason not to.",
+  "visual": "500 tick, arrow to 1000",
+  "id": 20,
+  "file": "polling/vo/020.wav",
+  "dur": 4.937
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "1000 hertz is the standard today. One message every millisecond.",
+  "visual": "1000 Hz mouse with a crown, \"the standard\"",
+  "id": 21,
+  "file": "polling/vo/021.wav",
+  "dur": 4.434
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "Almost every gaming mouse can do it, even the cheap ones.",
+  "visual": "Row of different mice, all with \"1000\"",
+  "id": 22,
+  "file": "polling/vo/022.wav",
+  "dur": 3.584
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "Here's a nice way to picture it. A 144 hertz monitor shows 144 pictures a second, and a 1000 hertz mouse sends about 7 messages for every one of those pictures. So every new picture gets a fresh mouse position.",
+  "visual": "Monitor frame strip; under each frame about 7 little dots",
+  "id": 23,
+  "file": "polling/vo/023.wav",
+  "dur": 15.655
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "Now, should you buy a 1000 hertz mouse?",
+  "visual": "Question card with the 1000 mouse",
+  "id": 24,
+  "file": "polling/vo/024.wav",
+  "dur": 2.443
+ },
+ {
+  "chapter": "1000 HZ",
+  "text": "Yes. For almost everyone, 1000 hertz is the sweet spot.",
+  "visual": "1000 mouse circled, tick",
+  "id": 25,
+  "file": "polling/vo/025.wav",
+  "dur": 3.971
+ },
+ {
+  "chapter": "2000 HZ",
+  "text": "2000 hertz sends a message every half a millisecond.",
+  "visual": "2000 Hz mouse, \"1 message = 0.5 ms\"",
+  "id": 26,
+  "file": "polling/vo/026.wav",
+  "dur": 3.466
+ },
+ {
+  "chapter": "2000 HZ",
+  "text": "Compared to 1000, you're saving at most half a millisecond. That's way less than a blink, which takes about 300 times longer.",
+  "visual": "Two stopwatches; an eye blinking, \"about 150 ms\"",
+  "id": 27,
+  "file": "polling/vo/027.wav",
+  "dur": 8.666
+ },
+ {
+  "chapter": "2000 HZ",
+  "text": "But it costs you something. Wireless mice drain their battery faster at higher polling rates.",
+  "visual": "Battery icon draining",
+  "id": 28,
+  "file": "polling/vo/028.wav",
+  "dur": 5.466
+ },
+ {
+  "chapter": "2000 HZ",
+  "text": "Now, should you buy a 2000 hertz mouse?",
+  "visual": "Question card with the 2000 mouse",
+  "id": 29,
+  "file": "polling/vo/029.wav",
+  "dur": 2.418
+ },
+ {
+  "chapter": "2000 HZ",
+  "text": "Only if you play fast shooters on a high refresh rate monitor. If you can't feel the difference, stay at 1000.",
+  "visual": "Shooter + 240 Hz monitor tick, \"can't feel it? stay at 1000\"",
+  "id": 30,
+  "file": "polling/vo/030.wav",
+  "dur": 7.082
+ },
+ {
+  "chapter": "4000 HZ",
+  "text": "4000 hertz sends a message every quarter of a millisecond.",
+  "visual": "4000 Hz mouse, \"1 message = 0.25 ms\"",
+  "id": 31,
+  "file": "polling/vo/031.wav",
+  "dur": 3.962
+ },
+ {
+  "chapter": "4000 HZ",
+  "text": "At this point your PC has to deal with 4000 tiny messages every single second, which means a little more work for your processor.",
+  "visual": "CPU sweating under a pile of tiny messages",
+  "id": 32,
+  "file": "polling/vo/032.wav",
+  "dur": 8.755
+ },
+ {
+  "chapter": "4000 HZ",
+  "text": "And on a wireless mouse, the battery goes down a lot faster.",
+  "visual": "Battery going from full to empty quickly",
+  "id": 33,
+  "file": "polling/vo/033.wav",
+  "dur": 3.577
+ },
+ {
+  "chapter": "4000 HZ",
+  "text": "Now, should you buy a 4000 hertz mouse?",
+  "visual": "Question card with the 4000 mouse",
+  "id": 34,
+  "file": "polling/vo/034.wav",
+  "dur": 2.492
+ },
+ {
+  "chapter": "4000 HZ",
+  "text": "If you're a serious competitive player with a really fast monitor, maybe. Everyone else won't notice.",
+  "visual": "Pro player with trophy tick, normal player shrug",
+  "id": 35,
+  "file": "polling/vo/035.wav",
+  "dur": 5.931
+ },
+ {
+  "chapter": "8000 HZ",
+  "text": "8000 hertz. A message every eighth of a millisecond.",
+  "visual": "8000 Hz mouse, \"1 message = 0.125 ms\"",
+  "id": 36,
+  "file": "polling/vo/036.wav",
+  "dur": 3.511
+ },
+ {
+  "chapter": "8000 HZ",
+  "text": "The first mouse that could do this came out in 2021, and now lots of gaming mice brag about it on the box.",
+  "visual": "Box with a giant \"8000 Hz!\" sticker, \"2021\"",
+  "id": 37,
+  "file": "polling/vo/037.wav",
+  "dur": 7.651
+ },
+ {
+  "chapter": "8000 HZ",
+  "text": "Compared to 1000 hertz, you save less than one millisecond. Reviewers argue about whether anyone can actually feel that.",
+  "visual": "Stopwatch \"less than 1 ms\", two stick figures arguing",
+  "id": 38,
+  "file": "polling/vo/038.wav",
+  "dur": 7.957
+ },
+ {
+  "chapter": "8000 HZ",
+  "text": "Meanwhile, wireless battery life can drop to a fraction of what it was, and older PCs can even stutter in some games.",
+  "visual": "Battery nearly empty; old PC with a jittery screen",
+  "id": 39,
+  "file": "polling/vo/039.wav",
+  "dur": 7.725
+ },
+ {
+  "chapter": "8000 HZ",
+  "text": "Now, should you buy an 8000 hertz mouse?",
+  "visual": "Question card with the 8000 mouse",
+  "id": 40,
+  "file": "polling/vo/040.wav",
+  "dur": 2.462
+ },
+ {
+  "chapter": "8000 HZ",
+  "text": "Only if you're chasing every tiny advantage, you have a fast PC, and a 240 hertz or faster monitor. For everyone else, it's a number for the box.",
+  "visual": "Fast PC + fast monitor tick, everyone else: \"a number for the box\"",
+  "id": 41,
+  "file": "polling/vo/041.wav",
+  "dur": 10.421
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "So here's the whole ladder. 125, 250, 500, 1000, 2000, 4000, and 8000 messages a second.",
+  "visual": "All seven mice climbing like stairs",
+  "id": 42,
+  "file": "polling/vo/042.wav",
+  "dur": 10.225
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "Office work? Anything is fine. Gaming? 1000 hertz. Pro on a really fast monitor? Try 2000 to 8000 and see if you can feel it.",
+  "visual": "Labels on the ladder; 1000 circled",
+  "id": 43,
+  "file": "polling/vo/043.wav",
+  "dur": 9.882
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "And go check your mouse's app right now, because some mice come set to a lower rate than they can actually do.",
+  "visual": "Mouse app, dropdown set to 125, red circle",
+  "id": 44,
+  "file": "polling/vo/044.wav",
+  "dur": 6.214
+ },
+ {
+  "chapter": "SO, WHICH ONE?",
+  "text": "But a fast mouse can't help much if your monitor is slow... so watch this.",
+  "visual": "Stick figure pointing up: \"watch this..\"",
+  "id": 45,
+  "file": "polling/vo/045.wav",
+  "dur": 4.293
+ }
+]
