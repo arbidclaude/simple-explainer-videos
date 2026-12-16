@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { Stick } from "./Stick";
 import { FONT, HzBadge, INK, MarkerCircle, RED, YELLOW } from "./kit";
+import { Medal } from "./psu/kit";
 
 const T = 20; // a moment after every pop-in and marker stroke has finished
 
@@ -49,6 +50,19 @@ const LadderThumb: React.FC = () => {
   );
 };
 
-export const Thumbnail: React.FC<{ variant: "versus" | "ladder" }> = ({ variant }) => (
-  <AbsoluteFill style={{ backgroundColor: "#fff" }}>{variant === "versus" ? <VersusThumb /> : <LadderThumb />}</AbsoluteFill>
+/** PSU video: Bronze, a huge circled Gold, Titanium, and a surprised figure. */
+const PsuThumb: React.FC = () => (
+  <svg viewBox="0 0 1280 720" width="100%" height="100%">
+    <rect width={1280} height={720} fill="#fff" />
+    <g transform="translate(190 500) rotate(-8)"><Medal tier="bronze" w={230} /></g>
+    <g transform="translate(1090 500) rotate(8)"><Medal tier="titanium" w={230} /></g>
+    <g transform="translate(640 490)"><Medal tier="gold" w={320} /></g>
+    {/* drawn at half size inside a 2x group so the marker line comes out twice as thick */}
+    <g transform="scale(2)"><MarkerCircle t={T} at={0} x={320} y={252} rx={100} ry={96} color={RED} seed="thumbP" /></g>
+    <Big x={640} y={88} size={112}>WHICH ONE?</Big>
+  </svg>
+);
+
+export const Thumbnail: React.FC<{ variant: "versus" | "ladder" | "psu" }> = ({ variant }) => (
+  <AbsoluteFill style={{ backgroundColor: "#fff" }}>{variant === "versus" ? <VersusThumb /> : variant === "ladder" ? <LadderThumb /> : <PsuThumb />}</AbsoluteFill>
 );

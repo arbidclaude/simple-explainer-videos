@@ -27,6 +27,7 @@ const lib: any = {
 lib.styles.thumb = { ...lib.styles.yt, stroke: 9, wobble: 1.2, boil: false };
 // The Doodle Specs mascot: the same figure wearing round glasses.
 lib.styles.ds = { ...lib.styles.yt, specs: true };
+lib.styles.thumbds = { ...lib.styles.thumb, specs: true };
 
 export type StickScene = {
   actors?: any[];

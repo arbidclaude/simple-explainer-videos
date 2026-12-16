@@ -21,6 +21,7 @@ export const RemotionRoot: React.FC = () => {
     <Composition id="LogoLockup" component={Logo} defaultProps={{ variant: "lockup" as const }} durationInFrames={1} fps={FPS} width={1600} height={600} />
     <Composition id="Banner" component={Logo} defaultProps={{ variant: "banner" as const }} durationInFrames={1} fps={FPS} width={2560} height={1440} />
     <Composition id="BannerGuide" component={Logo} defaultProps={{ variant: "bannerGuide" as const }} durationInFrames={1} fps={FPS} width={2560} height={1440} />
+    <Composition id="ThumbPsu" component={Thumbnail} defaultProps={{ variant: "psu" as const }} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="ThumbVersus" component={Thumbnail} defaultProps={{ variant: "versus" as const }} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="ThumbLadder" component={Thumbnail} defaultProps={{ variant: "ladder" as const }} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition
