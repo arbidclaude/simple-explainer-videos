@@ -25,12 +25,29 @@ How it is built:
   that (no downloads, rights), so we draw the comparisons ourselves.
 - Ends on an "OTHER COOL VIDEOS" end screen.
 
+How the script works (Whisper transcript in `transcripts/every-gpu-feature.txt`):
+
+- **No intro at all.** The first word is the first chapter name: "Ray tracing."
+- **Fast and dense:** about 2,000 words in 9:40, roughly 207 words a minute.
+  Our videos run about 140.
+- **Every chapter uses the same five steps:**
+  1. Say the name ("DLSS.").
+  2. One-sentence definition ("a feature that helps reduce the workload on your GPU").
+  3. How it works, starting "So the way this works is..." or "Normally... but with X...".
+  4. "Let's compare these two images" and point at the difference.
+  5. The catch ("However... your FPS will drop") and who it suits.
+- **Personal verdicts:** "most people, including myself, prefer high".
+- **One-line outro:** "I also made some other cool videos too, so don't forget to watch them later, okay?"
+
 What we borrow:
 
 1. Off/On split screens with labels, drawn in our doodle style.
 2. A yellow "cost" box with a number on each side of a comparison.
 3. Zoom callout boxes for small details.
 4. An end screen card pointing to other videos.
+5. A much shorter intro (one or two lines), then straight into chapter one.
+6. Tighter pacing: shorter pauses between lines and a slightly faster voice.
+7. The same five-step chapter formula, ending with our "should you buy it?" line.
 
 ## 2. Guideline short: "Your Claude AI animation looks cheap" (vertical, 74 s)
 

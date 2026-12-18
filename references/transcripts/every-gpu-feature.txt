@@ -1,0 +1,250 @@
+[0:00] Ray Tracing.
+[0:01] Ray tracing is a graphics feature
+[0:03] that makes lighting and reflections look more realistic.
+[0:06] So the way this works is,
+[0:07] instead of just adding light to objects,
+[0:09] ray tracing enables the GPU to simulate
+[0:12] how light travels from a source hits surfaces
+[0:15] and creates accurate reflections or shadows.
+[0:17] And just to make this clear,
+[0:18] let's compare these two images.
+[0:20] Without ray tracing, reflections are often inaccurate.
+[0:24] Even though there's a light source here,
+[0:26] you can barely see any reflection on the ground.
+[0:28] Also, the reflection on the tire doesn't make sense
+[0:31] because it appears on the right side
+[0:32] while the light is coming from the left side.
+[0:35] But when ray tracing is turned on,
+[0:37] not only the puddles clearly reflect the light source,
+[0:39] but the reflection appears
+[0:41] on the correct side of the tire as well.
+[0:42] But despite looking that good,
+[0:44] it doesn't mean you always have to use ray tracing
+[0:47] because ray tracing is mostly suitable in scenes
+[0:49] with light sources around reflective surfaces
+[0:52] such as glass, water, or any similar objects.
+[0:55] But if the game mostly takes place in open areas
+[0:57] with no reflective surfaces like this grassland,
+[1:00] the difference becomes very small
+[1:02] even when you turn on ray tracing.
+[1:04] Also, when using ray tracing, your FPS will drop
+[1:07] since this feature requires a lot of GPU power in VRAM.
+[1:10] And this is even worse when you use it in competitive games
+[1:13] because without ray tracing,
+[1:14] you can still get hundreds of FPS.
+[1:17] But with ray tracing, your FPS will drop significantly.
+[1:21] Path tracing.
+[1:22] Path tracing is similar to ray tracing,
+[1:25] but it is even more advanced.
+[1:26] With ray tracing, it only handles effects
+[1:28] like light sources and reflections in certain areas.
+[1:31] But some areas right here are not affected
+[1:33] despite there being a big bright neon light.
+[1:36] But with path tracing,
+[1:37] it calculates lighting for the entire scene,
+[1:40] making the overall image look even more realistic.
+[1:43] Because of this, some scenes can look so close to real life
+[1:46] that it becomes hard to distinguish which one is rendered
+[1:49] and which one is captured in reality.
+[1:51] However, this also makes path tracing much heavier,
+[1:54] so your FPS will drop significantly
+[1:56] even compared to regular ray tracing.
+[1:58] And just like before, if the scene has balanced lighting,
+[2:01] even the difference between ray tracing and path tracing
+[2:04] can be very small.
+[2:06] On the other hand, in scenes with many light sources
+[2:08] and reflective materials like this,
+[2:10] path tracing can sometimes make the reflection too strong
+[2:13] while ray tracing here looks better
+[2:15] because it doesn't look flat, but also not too reflective.
+[2:18] Because of these reasons,
+[2:19] more people prefer using ray tracing
+[2:21] instead of path tracing.
+[2:23] DLSS.
+[2:24] DLSS, which stands for Deep Learning Super Sampling,
+[2:27] is a feature made by NVIDIA
+[2:29] that helps reduce the workload on your GPU.
+[2:31] This feature is especially useful
+[2:33] if we often use ray tracing or play on high resolutions.
+[2:36] For example, when you play a game in 4K resolution,
+[2:40] the GPU has to render more than 8 million pixels
+[2:42] every frame, which can be very demanding to do.
+[2:45] So instead of forcing it, we can use the DLSS feature.
+[2:48] So now the GPU only needs to render the game in 1080p
+[2:52] and the rest is handled by DLSS
+[2:54] using AI upscaling technique to reach that 4K resolution.
+[2:58] And since the GPU only needs to render the lower resolution,
+[3:01] the load becomes much lighter as well.
+[3:04] As a result, even if a heavy game only runs
+[3:06] at around 30 frames per second natively,
+[3:09] enabling DLSS can significantly increase the frame rate
+[3:12] and make gameplay feel much smoother.
+[3:14] However, since it relies on AI reconstruction,
+[3:17] DLSS can sometimes show small visual artifacts
+[3:20] or minor glitches.
+[3:21] Because of this, some people don't like using it
+[3:23] and prefer native resolution instead.
+[3:26] FSR, FSR stands for FidelityFX Super Resolution
+[3:30] and it is AMD's version of upscaling technology.
+[3:33] Similar to DLSS, the frames are rendered
+[3:36] at a lower resolution and then upscaled
+[3:38] to a higher resolution to improve performance.
+[3:40] However, in terms of image quality,
+[3:42] FSR can sometimes look less sharp and solid
+[3:45] compared to DLSS.
+[3:46] But the good thing is, unlike DLSS,
+[3:49] which is only available in the NVIDIA GPU,
+[3:51] FSR works on both AMD and NVIDIA graphics cards.
+[3:55] This makes it a great alternative option
+[3:57] because in some cases, DLSS can show visual issues
+[4:00] such as ghosting or blurriness.
+[4:01] And this happens especially after a certain driver update.
+[4:05] Frame generation.
+[4:07] Frame generation is a feature that can boost FPS
+[4:10] and improve motion smoothness in heavy games.
+[4:12] Normally, your GPU renders every frame one by one,
+[4:15] but with frame generation enabled,
+[4:17] the system inserts artificial frames between the real ones.
+[4:20] Because of this, the total FPS shown on screen
+[4:23] becomes much higher, which makes motion look smoother.
+[4:26] But despite being smoother,
+[4:28] frame generation can also increase latency or input lag.
+[4:31] So in practice, when we compare the responsiveness
+[4:34] in these two images, the bullet has already
+[4:36] reached the destination and bounced off the target
+[4:38] in native rendering.
+[4:39] But with frame generation on,
+[4:41] the bullet is still traveling
+[4:42] and hasn't reached the target yet.
+[4:44] That's why frame generation is not ideal
+[4:46] for fast-paced competitive games.
+[4:48] It is better suited for cinematic AAA games
+[4:50] where smooth visuals matter more than reaction time.
+[4:53] Not only that, some people also prefer native rendering
+[4:56] because it looks solid and has better image accuracy.
+[4:59] But as you can see here with the frame generation,
+[5:01] sometimes there are some visual issues
+[5:03] like distortion or ghosting on the image.
+[5:06] Dynamic resolution.
+[5:07] Dynamic resolution scaling is a feature
+[5:09] that helps maintain stable FPS in demanding scenes.
+[5:13] So let's say we are playing at a stable 60 FPS.
+[5:16] Normally, when heavy visual effects like explosions
+[5:19] or large particle effects appear,
+[5:20] the GPU has to work harder and the FPS suddenly drops
+[5:24] and then the FPS returns to normal
+[5:26] once the scene becomes lighter.
+[5:27] But when dynamic resolution is enabled,
+[5:29] the game automatically lowers the resolution
+[5:32] during those heavy moments instead,
+[5:33] which allows the FPS to stay stable.
+[5:36] Then once the heavy effects are gone,
+[5:37] the resolution increases back to its original level.
+[5:41] HDR.
+[5:42] HDR stands for high dynamic range
+[5:44] and it's a feature that improves the brightness
+[5:46] and color depth of a scene.
+[5:48] Without HDR, images can look flat.
+[5:50] But if we activate HDR, the contrast becomes stronger
+[5:54] and colors look richer
+[5:55] even to the tiniest details in the background.
+[5:58] And this is great
+[5:59] because when colors get separated clearly,
+[6:01] it is easier to see objects or enemies in shadows or fog.
+[6:04] But without HDR, we can barely see the shape of the object
+[6:08] because everything gets blended together.
+[6:10] But remember, your TV or monitor
+[6:12] also needs to support HDR.
+[6:14] Otherwise, you won't see the full HDR effect on the screen.
+[6:17] Display Sync.
+[6:19] Display Sync is a technology that handles screen tearing.
+[6:21] So screen tearing happens when the GPU produces frames
+[6:24] per second at a different speed
+[6:26] than the monitor's refresh rate.
+[6:28] When a new frame is sent
+[6:29] before the monitor finishes showing the previous one,
+[6:31] parts of two different frames appear on the screen
+[6:33] at the same time.
+[6:34] So to solve this tearing,
+[6:36] we have a technology called Vertical Sync or VSync
+[6:39] that can force the GPU to match
+[6:41] the monitor's refresh rate.
+[6:42] However, doing this can also increase input lag
+[6:45] because the GPU is being forced
+[6:47] to follow the monitor's refresh rate.
+[6:48] To improve this,
+[6:50] NVIDIA introduced G-Sync and AMD introduced FreeSync.
+[6:53] So instead of forcing the GPU like V-Sync,
+[6:55] these technologies allow the monitor
+[6:57] to synchronize its refresh rate dynamically
+[7:00] to match the GPU's output instead.
+[7:02] As a result, this handles the tearing
+[7:04] while also keeping input latency lower
+[7:07] compared to traditional V-Sync.
+[7:08] But remember, to use G-Sync or FreeSync,
+[7:11] you also need a compatible monitor
+[7:13] that supports these features.
+[7:14] That is why I've also tagged some recommended monitors
+[7:17] that are compatible just in case you're interested.
+[7:20] Anti-aliasing.
+[7:21] Anti-aliasing is a feature that smooths out edges in games.
+[7:25] In video games,
+[7:26] many objects can look jagged along their sides.
+[7:28] This effect is called aliasing,
+[7:30] and it happens because games are rendered using pixels.
+[7:33] You may not notice the jagged edges
+[7:35] if you're sitting a bit far from the screen,
+[7:37] but since most people sit closer when playing,
+[7:39] those edges become visible,
+[7:41] making the game graphics look so harsh.
+[7:43] That's why anti-aliasing
+[7:45] is enabled to make them look clean and smooth.
+[7:48] Anisotropic filtering.
+[7:50] When a scene shows a long road or wide ground,
+[7:53] usually only objects that are close to you look sharp,
+[7:55] but objects that are far away
+[7:57] start to look blurry and unclear.
+[7:59] And this is bad because there are many games
+[8:01] that require us to view them from this angle,
+[8:03] like racing or massive open world games.
+[8:06] That's why anisotropic filtering is enabled,
+[8:08] allowing the GPU to keep textures sharp
+[8:11] even when they stretch far into the distance.
+[8:14] Texture quality.
+[8:15] Textures are the images wrapped around objects,
+[8:17] like cracks on a wall or a character's clothes.
+[8:20] And just to make this clear,
+[8:21] texture quality is different from resolution.
+[8:24] Resolution changes the number of pixels,
+[8:26] like 1080p or 4K,
+[8:28] and affects the clarity of the entire image,
+[8:30] while texture quality only changes the level of detail
+[8:33] on object surfaces, not the entire image.
+[8:35] Now, when it comes to texture detail,
+[8:37] most low-quality ones won't even show any pattern at all,
+[8:40] just like the wrapping on the sheath.
+[8:42] When set to medium, some pattern starts to appear,
+[8:45] even though it still looks blurry.
+[8:46] On high texture quality,
+[8:48] the woven fabric detail becomes clearly visible
+[8:51] and more realistic.
+[8:52] But if we set it to ultra or very high in this context,
+[8:55] the difference is actually very small compared to high.
+[8:58] That is why most people, including myself,
+[9:00] prefer high instead of ultra,
+[9:02] especially since we won't notice the difference anyway,
+[9:04] and it doesn't burden the GPU as much.
+[9:08] NVENC.
+[9:09] NVENC is a built-in hardware video encoder
+[9:11] inside NVIDIA graphics cards,
+[9:13] and it is useful for streaming and recording.
+[9:15] So normally, when you're streaming or recording,
+[9:17] the CPU is the one that handles it.
+[9:19] But this is bad because encoding is a demanding task,
+[9:22] so it can lower your FPS.
+[9:24] But with NVENC, the encoding is handled
+[9:26] by a dedicated chip inside the GPU instead.
+[9:29] As a result, CPU usage stays lower
+[9:32] and FPS drops are minimized.
+[9:34] Anyway, I also made some other cool videos too,
+[9:36] so don't forget to watch them later, okay?
